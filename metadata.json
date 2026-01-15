@@ -1,0 +1,15 @@
+{
+  "name": "Flashtic",
+  "description": "Native-wrapped flashlight and secure vault application.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "permissions": [
+    "android.permission.CAMERA",
+    "android.permission.FLASHLIGHT",
+    "android.permission.VIBRATE",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.READ_EXTERNAL_STORAGE"
+  ]
+}

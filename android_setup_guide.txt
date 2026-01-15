@@ -1,0 +1,14 @@
+
+1. Open Android Studio -> New Project -> Empty Views Activity (Java).
+2. Project Name: Flashtic
+3. Package Name: com.app.flashtic
+
+Step 4: Open 'app/manifests/AndroidManifest.xml' and add these above <application>:
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.FLASHLIGHT" />
+<uses-permission android:name="android.permission.VIBRATE" />
+<uses-feature android:name="android.hardware.camera" />
+<uses-feature android:name="android.hardware.camera.flash" />
+
+Step 5: Replace 'app/java/com/app/flashtic/MainActivity.java' with the code below.
+Step 6: Ensure your website (this project) is hosted (e.g., on Vercel/GitHub Pages) or copy the build folder to assets.
